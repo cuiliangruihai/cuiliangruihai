@@ -29,8 +29,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#ff6e61&color_dots=#232420,#5a2c29,#8f3d37,#cc5248,#ff6e61
-            dist/snake-light.svg?palette=github-light&color_snake=#c93b2f&color_dots=#e8e3d7,#f5c2bc,#ea9188,#dc6256,#c93b2f
+            snk-out/snake-dark.svg?palette=github-dark&color_snake=#ff6e61&color_dots=#232420,#5a2c29,#8f3d37,#cc5248,#ff6e61
+            snk-out/snake-light.svg?palette=github-light&color_snake=#c93b2f&color_dots=#e8e3d7,#f5c2bc,#ea9188,#dc6256,#c93b2f
 
       - name: Generate 3D Isometric Contribution Graph (Coral Dark & Light)
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
@@ -39,23 +39,23 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: config/3d-contrib-coral.json
 
-      - name: Copy 3D graphs into dist
-        run: |
-          mkdir -p dist
-          cp profile-3d-contrib/profile-coral-dark.svg dist/3d-contrib-dark.svg
-          cp profile-3d-contrib/profile-coral-light.svg dist/3d-contrib-light.svg
-
-      - name: Generate live telemetry, streak, activity, trophies & project cards
+      - name: Assemble generated SVGs into runner-owned publish dir
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/generate_profile_svgs.py --out-dir dist
+        run: |
+          mkdir -p publish
+          cp snk-out/snake-dark.svg publish/snake-dark.svg
+          cp snk-out/snake-light.svg publish/snake-light.svg
+          cp profile-3d-contrib/profile-coral-dark.svg publish/3d-contrib-dark.svg
+          cp profile-3d-contrib/profile-coral-light.svg publish/3d-contrib-light.svg
+          python3 scripts/generate_profile_svgs.py --out-dir publish
 
-      - name: Publish dist/ cleanly to orphan output branch
+      - name: Publish generated SVGs cleanly to orphan output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd dist
+          cd publish
           git init
           git checkout -B output
           git config user.name "github-actions[bot]"
