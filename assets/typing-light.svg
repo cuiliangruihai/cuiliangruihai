@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 58" width="1000" height="58" role="img" aria-label="Dynamic Typing Tagline">
+  <defs>
+    <linearGradient id="tbg-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#faf8f3"/>
+      <stop offset="50%" stop-color="#efeae0"/>
+      <stop offset="100%" stop-color="#faf8f3"/>
+    </linearGradient>
+    <clipPath id="type-clip-light-0"><rect x="62" y="0" width="845" height="58"><animate attributeName="width" values="845;845;0;0;845" keyTimes="0;0.19;0.245;0.99;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-clip-light-1"><rect x="62" y="0" width="0" height="58"><animate attributeName="width" values="0;0;845;845;0;0" keyTimes="0;0.250;0.360;0.475;0.495;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-clip-light-2"><rect x="62" y="0" width="0" height="58"><animate attributeName="width" values="0;0;845;845;0;0" keyTimes="0;0.500;0.610;0.725;0.745;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-clip-light-3"><rect x="62" y="0" width="0" height="58"><animate attributeName="width" values="0;0;845;845;0;0" keyTimes="0;0.750;0.860;0.975;0.995;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .eq1 { animation: eq 1.4s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+    .eq2 { animation: eq 1.1s ease-in-out 0.2s infinite; transform-origin: bottom; transform-box: fill-box; }
+    .eq3 { animation: eq 1.6s ease-in-out 0.4s infinite; transform-origin: bottom; transform-box: fill-box; }
+    .eq4 { animation: eq 1.2s ease-in-out 0.6s infinite; transform-origin: bottom; transform-box: fill-box; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes eq {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="57" rx="12" fill="url(#tbg-light)" stroke="#d6d1c4" stroke-width="1"/>
+  <rect x="14" y="14" width="32" height="30" rx="8" fill="#f9e7e4" stroke="#e3b3ad" stroke-width="1"/>
+  <text x="30" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#c93b2f">❯</text>
+
+  <g clip-path="url(#type-clip-light-0)" opacity="1"><animate attributeName="opacity" values="1;1;1;0;0;1" keyTimes="0;0.19;0.225;0.245;0.99;1" dur="16.0s" repeatCount="indefinite"/><text x="62" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14.2" font-weight="500" fill="#181816">Quant Research &amp; Multi-Factor Pipelines  ·  量化因子挖掘与多因子回测实验室</text></g>
+  <g clip-path="url(#type-clip-light-1)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.475;0.495;1" dur="16.0s" repeatCount="indefinite"/><text x="62" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14.2" font-weight="500" fill="#181816">Local-First Apps &amp; macOS Craft  ·  本地优先词汇工作台与双语 Rime 输入法</text></g>
+  <g clip-path="url(#type-clip-light-2)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.510;0.725;0.745;1" dur="16.0s" repeatCount="indefinite"/><text x="62" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14.2" font-weight="500" fill="#181816">AI Agents, Codex Pets &amp; Creative Web  ·  AI 智能体、动画桌宠与沉浸式非遗展陈</text></g>
+  <g clip-path="url(#type-clip-light-3)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.760;0.975;0.995;1" dur="16.0s" repeatCount="indefinite"/><text x="62" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14.2" font-weight="500" fill="#181816">Python · C++ · TypeScript · Swift · Java · LaTeX  //  Always Exploring ∞</text></g>
+
+  <!-- Right live telemetry cursor + equalizer -->
+  <rect x="920" y="21" width="9" height="17" rx="2" fill="#c93b2f" class="cursor"/>
+  <g transform="translate(944, 20)">
+    <rect x="0" y="2" width="4" height="16" rx="2" fill="#c93b2f" class="eq1"/>
+    <rect x="8" y="2" width="4" height="16" rx="2" fill="#d47a1f" class="eq2"/>
+    <rect x="16" y="2" width="4" height="16" rx="2" fill="#e56b60" class="eq3"/>
+    <rect x="24" y="2" width="4" height="16" rx="2" fill="#c93b2f" class="eq4"/>
+  </g>
+</svg>

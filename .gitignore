@@ -1,0 +1,5 @@
+dist/
+profile-3d-contrib/
+__pycache__/
+*.pyc
+.DS_Store

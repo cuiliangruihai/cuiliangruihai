@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 322" width="1000" height="322" role="img" aria-label="Cyber Terminal Profile Card">
+  <defs>
+    <clipPath id="term-clip-light">
+      <rect x="0.5" y="0.5" width="999" height="321" rx="16"/>
+    </clipPath>
+    <linearGradient id="sigil-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c93b2f"/>
+      <stop offset="100%" stop-color="#d47a1f"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .blink-cur { animation: curBlink 1.05s steps(1) infinite; }
+    .sigil-pulse { animation: sPulse 4s ease-in-out infinite; }
+    @keyframes curBlink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    @keyframes sPulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#term-clip-light)">
+    <rect width="1000" height="322" fill="#faf8f3"/>
+    <!-- Title bar -->
+    <rect width="1000" height="38" fill="#ece7dc"/>
+    <line x1="0" y1="38" x2="1000" y2="38" stroke="#d6d1c4" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5.8" fill="#c93b2f"/>
+    <circle cx="44" cy="19" r="5.8" fill="#d47a1f"/>
+    <circle cx="64" cy="19" r="5.8" fill="#7d7b72"/>
+    <text x="500" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#7d7b72">reha@cuiliangruihai  —  zsh  —  neofetch --profile</text>
+    <text x="974" y="23.5" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#c93b2f">● ONLINE</text>
+
+    <!-- Left decorative sigil card -->
+    <rect x="28" y="58" width="268" height="236" rx="12" fill="#f5f2eb" stroke="#d6d1c4" stroke-width="1"/>
+    <g transform="translate(162, 134)">
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="none" stroke="#ccc6b8" stroke-width="1.2"/>
+      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="url(#sigil-grad-light)" stroke-width="1.5" stroke-dasharray="6 4" class="sigil-pulse">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="42s" repeatCount="indefinite"/>
+      </polygon>
+      <path d="M0 0 C-18 -22 -31 -15 -31 0 C-31 15 -18 22 0 0 C18 -22 31 -15 31 0 C31 15 18 22 0 0 Z"
+            fill="none" stroke="url(#sigil-grad-light)" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <text x="162" y="214" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#181816">CUILIANGRUIHAI</text>
+    <text x="162" y="234" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.8" letter-spacing="1.2" fill="#7d7b72">SYS: NOMINAL · EST. 2020</text>
+    <rect x="71.5" y="254" width="26" height="14" rx="4" fill="#faf8f3" stroke="#d6d1c4" stroke-width="0.8"/><rect x="102.5" y="254" width="26" height="14" rx="4" fill="#d6d1c4" stroke="#d6d1c4" stroke-width="0.8"/><rect x="133.5" y="254" width="26" height="14" rx="4" fill="#e56b60" stroke="#d6d1c4" stroke-width="0.8"/><rect x="164.5" y="254" width="26" height="14" rx="4" fill="#c93b2f" stroke="#d6d1c4" stroke-width="0.8"/><rect x="195.5" y="254" width="26" height="14" rx="4" fill="#d47a1f" stroke="#d6d1c4" stroke-width="0.8"/><rect x="226.5" y="254" width="26" height="14" rx="4" fill="#181816" stroke="#d6d1c4" stroke-width="0.8"/>
+
+    <!-- Right terminal output -->
+    <text x="332" y="82" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#c93b2f">➜</text>
+    <text x="352" y="82" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#d47a1f">~</text>
+    <text x="374" y="82" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#181816">neofetch --profile cuiliangruihai</text>
+    <line x1="332" y1="94" x2="964" y2="94" stroke="#ccc6b8" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <g class="row r1"><text x="332" y="116" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">User        </text><text x="444" y="116" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="116" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">Liangruihai Cui (Reha)  ·  @cuiliangruihai</text></g><g class="row r2"><text x="332" y="144" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">Focus       </text><text x="444" y="144" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="144" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">Quant Research · Local-First Apps · AI Agents · Creative Web</text></g><g class="row r3"><text x="332" y="172" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">Building    </text><text x="444" y="172" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="172" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">factor-zoo (量化因子实验室) &amp; vocab-internalization (词汇内化)</text></g><g class="row r4"><text x="332" y="200" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">Side Quests </text><text x="444" y="200" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="200" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">macOS Rime 双语输入法 · Codex 动画桌宠 · 闽都非遗数字展陈</text></g><g class="row r5"><text x="332" y="228" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">Languages   </text><text x="444" y="228" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="228" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">Python · C++ · TypeScript · JavaScript · Swift · Java · C · LaTeX</text></g><g class="row r6"><text x="332" y="256" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">Philosophy  </text><text x="444" y="256" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#7d7b72">:</text><text x="462" y="256" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.8" fill="#181816">Make complex workflows reproducible, tactile &amp; joyful to use.</text></g>
+
+    <!-- Active prompt at bottom -->
+    <line x1="332" y1="274" x2="964" y2="274" stroke="#ccc6b8" stroke-width="1"/>
+    <text x="332" y="298" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#c93b2f">➜</text>
+    <text x="352" y="298" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#d47a1f">~/projects</text>
+    <text x="444" y="298" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#52514a">git commit -m "build something tactile &amp; useful"</text>
+    <rect x="844" y="285" width="9" height="16" rx="1.5" fill="#c93b2f" class="blink-cur"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="321" rx="16" fill="none" stroke="#d6d1c4" stroke-width="1"/>
+</svg>

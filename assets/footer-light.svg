@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="Footer Wave">
+  <defs>
+    <clipPath id="foot-clip-light">
+      <rect x="0.5" y="0.5" width="999" height="127" rx="16"/>
+    </clipPath>
+    <linearGradient id="fbg-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5f2eb"/>
+      <stop offset="50%" stop-color="#faf8f3"/>
+      <stop offset="100%" stop-color="#f5f2eb"/>
+    </linearGradient>
+    <linearGradient id="finf-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c93b2f"/>
+      <stop offset="100%" stop-color="#d47a1f"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .fw1 { animation: fSlideA 11s linear infinite; }
+    .fw2 { animation: fSlideB 16s linear infinite; }
+    @keyframes fSlideA {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-1000px); }
+    }
+    @keyframes fSlideB {
+      0% { transform: translateX(-1000px); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+
+  <g clip-path="url(#foot-clip-light)">
+    <rect width="1000" height="128" fill="url(#fbg-light)"/>
+    <!-- Animated top waves -->
+    <g class="fw1">
+      <path d="M0 32 Q 125 56, 250 32 T 500 32 T 750 32 T 1000 32 T 1250 32 T 1500 32 T 1750 32 T 2000 32 L 2000 0 L 0 0 Z" fill="rgba(201, 59, 47, 0.14)"/>
+    </g>
+    <g class="fw2">
+      <path d="M0 24 Q 166 44, 333 24 T 666 24 T 1000 24 T 1333 24 T 1666 24 T 2000 24 L 2000 0 L 0 0 Z" fill="rgba(212, 122, 31, 0.10)"/>
+    </g>
+
+    <!-- Center infinity icon + signoff -->
+    <g transform="translate(500, 62)">
+      <path d="M0 0 C-11 -13 -19 -9 -19 0 C-19 9 -11 13 0 0 C11 -13 19 -9 19 0 C19 9 11 13 0 0 Z"
+            fill="none" stroke="url(#finf-light)" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <text x="500" y="92" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.4" fill="#181816">THANKS FOR STOPPING BY  ·  CUILIANGRUIHAI</text>
+    <text x="500" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#7d7b72">OBSIDIAN CORAL EDITION  ·  AUTO-SYNCED DAILY VIA GITHUB ACTIONS</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="127" rx="16" fill="none" stroke="#d6d1c4" stroke-width="1"/>
+</svg>

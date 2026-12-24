@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310" role="img" aria-label="Liangruihai Cui — GitHub Profile Banner">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="999" height="309" rx="18"/>
+    </clipPath>
+    <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f3"/>
+      <stop offset="100%" stop-color="#f5f2eb"/>
+    </linearGradient>
+    <radialGradient id="orb-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c93b2f" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#d47a1f" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#c93b2f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c93b2f"/>
+      <stop offset="55%" stop-color="#d47a1f"/>
+      <stop offset="100%" stop-color="#c93b2f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="infinity-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c93b2f"/>
+      <stop offset="50%" stop-color="#e56b60"/>
+      <stop offset="100%" stop-color="#d47a1f"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#eae5d9" stroke-width="1"/>
+    </pattern>
+    <filter id="coral-blur-light" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: beacon 2.4s ease-out infinite;
+    }
+    .glow-breathe {
+      animation: breathe 5.5s ease-in-out infinite;
+    }
+    .comet-loop {
+      stroke-dasharray: 52 348;
+      animation: comet 3.2s linear infinite;
+    }
+    .wave-a {
+      animation: slideA 12s linear infinite;
+    }
+    .wave-b {
+      animation: slideB 18s linear infinite;
+    }
+    .scan-bar {
+      animation: scan 6.5s ease-in-out infinite;
+    }
+    .spark-1 { animation: rise 5.2s ease-in-out infinite; }
+    .spark-2 { animation: rise 6.6s ease-in-out 1.4s infinite; }
+    .spark-3 { animation: rise 4.8s ease-in-out 2.6s infinite; }
+    .spark-4 { animation: rise 7.1s ease-in-out 0.7s infinite; }
+    .bar-pulse { animation: barSlide 3.6s ease-in-out infinite; }
+    @keyframes beacon {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    @keyframes comet {
+      0% { stroke-dashoffset: 400; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes slideA {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-1000px); }
+    }
+    @keyframes slideB {
+      0% { transform: translateX(-1000px); }
+      100% { transform: translateX(0); }
+    }
+    @keyframes scan {
+      0%, 100% { transform: translateX(0); opacity: 0.25; }
+      50% { transform: translateX(520px); opacity: 0.85; }
+    }
+    @keyframes rise {
+      0% { transform: translateY(18px); opacity: 0; }
+      25% { opacity: 0.9; }
+      75% { opacity: 0.7; }
+      100% { transform: translateY(-28px); opacity: 0; }
+    }
+    @keyframes barSlide {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base & architectural grid -->
+    <rect width="1000" height="310" fill="url(#bg-grad-light)"/>
+    <rect width="1000" height="310" fill="url(#grid-light)" opacity="0.85"/>
+
+    <!-- Ambient coral ember glow on right stage -->
+    <circle cx="836" cy="154" r="175" fill="url(#orb-glow-light)" class="glow-breathe"/>
+
+    <!-- Subtle flowing coral waves along bottom -->
+    <g class="wave-a">
+      <path d="M0 272 Q 125 250, 250 272 T 500 272 T 750 272 T 1000 272 T 1250 272 T 1500 272 T 1750 272 T 2000 272 L 2000 315 L 0 315 Z" fill="rgba(201, 59, 47, 0.14)"/>
+    </g>
+    <g class="wave-b">
+      <path d="M0 282 Q 166 262, 333 282 T 666 282 T 1000 282 T 1333 282 T 1666 282 T 2000 282 L 2000 315 L 0 315 Z" fill="rgba(212, 122, 31, 0.10)"/>
+    </g>
+
+    <!-- Architectural divider rules honoring original header geometry -->
+    <path d="M44 58 H956 M44 252 H956 M706 58 V252" stroke="#ccc6b8" stroke-width="1" fill="none"/>
+    <!-- Animated shimmer glider along top rail -->
+    <rect x="44" y="57.2" width="140" height="2" rx="1" fill="#c93b2f" class="scan-bar"/>
+
+    <!-- Top telemetry header -->
+    <circle cx="52" cy="34" r="5" fill="#c93b2f"/>
+    <circle cx="52" cy="34" r="5" fill="none" stroke="#c93b2f" stroke-width="1.8" class="pulse-ring"/>
+    <text x="68" y="39" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="2.2" fill="#52514a">PERSONAL INDEX // CUILIANGRUIHAI</text>
+    <text x="956" y="39" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.8" fill="#7d7b72">GITHUB · EST. 2020 · BUILD LAB</text>
+
+    <!-- Left typography stage -->
+    <rect x="44" y="76" width="218" height="24" rx="12" fill="#f9e7e4" stroke="#e3b3ad" stroke-width="1"/>
+    <text x="153" y="92" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#c93b2f">01 // DEVELOPER &amp; BUILDER</text>
+
+    <text x="42" y="156" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.2" fill="#181816">Liangruihai Cui</text>
+
+    <!-- Glowing coral accent bar -->
+    <rect x="44" y="170" width="380" height="3.5" rx="1.75" fill="url(#accent-line-light)" class="bar-pulse"/>
+
+    <text x="44" y="204" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500" fill="#52514a">Quant Research · Local-First Apps · AI Agents · Creative Web</text>
+    <text x="44" y="232" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14.5" fill="#7d7b72">把复杂研究与想法，打磨成可复现、有手感、本地优先的软件工具</text>
+
+    <!-- Right kinetic orbital infinity emblem -->
+    <g transform="translate(831, 155)">
+      <!-- Outer rotating dashed telemetry ring -->
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#ccc6b8" stroke-width="1" stroke-dasharray="4 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="34s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Inner counter-rotating precision arc ring -->
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#c93b2f" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="28 18 8 18">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Subtle crosshair coordinates -->
+      <path d="M-92 0 H-76 M76 0 H92 M0 -92 V-76 M0 76 V92" stroke="#ccc6b8" stroke-width="1"/>
+
+      <!-- Glowing infinity loop (evolved from original signature mark) -->
+      <path d="M0 0 C-38 -46 -64 -33 -64 0 C-64 33 -38 46 0 0 C38 -46 64 -33 64 0 C64 33 38 46 0 0 Z"
+            fill="none" stroke="#c93b2f" stroke-width="8" stroke-opacity="0.22" filter="url(#coral-blur-light)"/>
+      <path d="M0 0 C-38 -46 -64 -33 -64 0 C-64 33 -38 46 0 0 C38 -46 64 -33 64 0 C64 33 38 46 0 0 Z"
+            fill="none" stroke="url(#infinity-grad-light)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Racing luminous comet along the infinity path -->
+      <path d="M0 0 C-38 -46 -64 -33 -64 0 C-64 33 -38 46 0 0 C38 -46 64 -33 64 0 C64 33 38 46 0 0 Z"
+            fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" class="comet-loop"/>
+
+      <!-- Floating ember sparks -->
+      <circle cx="-54" cy="-42" r="2.6" fill="#c93b2f" class="spark-1"/>
+      <circle cx="58" cy="-34" r="2.1" fill="#d47a1f" class="spark-2"/>
+      <circle cx="48" cy="48" r="2.4" fill="#e56b60" class="spark-3"/>
+      <circle cx="-46" cy="44" r="1.9" fill="#d47a1f" class="spark-4"/>
+    </g>
+
+    <!-- Subtle bottom HUD micro-label -->
+    <text x="44" y="286" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#7d7b72">STATUS: SHIPPING  ·  THEME: OBSIDIAN CORAL  ·  MODE: LIGHT</text>
+    <text x="956" y="286" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#c93b2f">∞  KEEP BUILDING</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="999" height="309" rx="18" fill="none" stroke="#d6d1c4" stroke-width="1"/>
+</svg>
