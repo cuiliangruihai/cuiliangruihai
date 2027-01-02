@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 194" width="1000" height="194" role="img" aria-label="GitHub Contribution Streak">
+  <defs>
+    <linearGradient id="st-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c93b2f"/>
+      <stop offset="100%" stop-color="#d47a1f"/>
+    </linearGradient>
+    <radialGradient id="st-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c93b2f" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c93b2f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .flame-pulse { transform-box: fill-box; transform-origin: center; animation: fPulse 2.4s ease-in-out infinite; }
+    .halo-pulse { animation: hPulse 3.5s ease-in-out infinite; }
+    @keyframes fPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    @keyframes hPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="193" rx="16" fill="#faf8f3" stroke="#d6d1c4" stroke-width="1"/>
+  <!-- Ambient glow behind center streak ring -->
+  <circle cx="500" cy="88" r="78" fill="url(#st-glow-light)" class="halo-pulse"/>
+
+  <!-- Column dividers -->
+  <line x1="333" y1="28" x2="333" y2="166" stroke="#ccc6b8" stroke-width="1"/>
+  <line x1="667" y1="28" x2="667" y2="166" stroke="#ccc6b8" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="166" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#7d7b72">TOTAL CONTRIBUTIONS</text>
+  <text x="166" y="102" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#181816">147</text>
+  <text x="166" y="132" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#c93b2f">37 Active Days · 累计活跃天数</text>
+  <text x="166" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#7d7b72">Apr 18, 2020 – Present</text>
+
+  <!-- Center: Current Streak with Animated Flame Ring -->
+  <g transform="translate(500, 82)">
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#e6e1d5" stroke-width="6"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="url(#st-grad-light)" stroke-width="6" stroke-linecap="round"
+            stroke-dasharray="232.2 44.2" transform="rotate(-62)"/>
+    <!-- Flame badge at top of ring -->
+    <circle cx="0" cy="-44" r="13" fill="#faf8f3"/>
+    <path d="M0 -54 C3 -49 7 -47 7 -42 C7 -38 4 -35 0 -35 C-4 -35 -7 -38 -7 -42 C-7 -46 -3 -49 -1 -51 C-1 -48 1 -47 2 -49 C2 -51 1 -53 0 -54 Z"
+          fill="#c93b2f" class="flame-pulse"/>
+    <text x="0" y="12" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="36" font-weight="800" fill="#181816">5</text>
+  </g>
+  <text x="500" y="146" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#c93b2f">CURRENT STREAK · 当前连续</text>
+  <text x="500" y="168" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#7d7b72">Dec 29, 2026 – Jan 02, 2027</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="834" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#7d7b72">LONGEST STREAK</text>
+  <text x="834" y="102" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#181816">5</text>
+  <text x="834" y="132" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#d47a1f">Days Record · 最长连续纪录</text>
+  <text x="834" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#7d7b72">Dec 29, 2026 – Jan 02, 2027</text>
+</svg>
